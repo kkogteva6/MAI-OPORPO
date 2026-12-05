@@ -3,3 +3,4 @@
 .venv-sbom/
 __pycache__/
 tasks.json
+.venv-sast/
