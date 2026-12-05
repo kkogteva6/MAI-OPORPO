@@ -1,0 +1,153 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a246d0-e9ff-7daf-bf31-d3de9bdfe5b2",
+  "CreatedAt": "2026-12-05T15:27:06.239903249Z",
+  "ArtifactName": "/scan/sbom.json",
+  "ArtifactType": "cyclonedx",
+  "Results": [
+    {
+      "Target": "Python",
+      "Class": "lang-pkgs",
+      "Type": "python-pkg",
+      "Packages": [
+        {
+          "ID": "Pygments@2.21.0",
+          "Name": "Pygments",
+          "Identifier": {
+            "PURL": "pkg:pypi/pygments@2.21.0",
+            "UID": "3d042c268b26450a",
+            "BOMRef": "Pygments==2.21.0"
+          },
+          "Version": "2.21.0",
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "DependsOn": [
+            "colorama@0.4.6"
+          ]
+        },
+        {
+          "ID": "click@8.3.1",
+          "Name": "click",
+          "Identifier": {
+            "PURL": "pkg:pypi/click@8.3.1",
+            "UID": "492be3ad5d7c9b7e",
+            "BOMRef": "click==8.3.1"
+          },
+          "Version": "8.3.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "DependsOn": [
+            "colorama@0.4.6"
+          ]
+        },
+        {
+          "ID": "colorama@0.4.6",
+          "Name": "colorama",
+          "Identifier": {
+            "PURL": "pkg:pypi/colorama@0.4.6",
+            "UID": "4b22776a0ed92680",
+            "BOMRef": "colorama==0.4.6"
+          },
+          "Version": "0.4.6",
+          "Licenses": [
+            "License :: OSI Approved :: BSD License"
+          ]
+        },
+        {
+          "ID": "markdown-it-py@4.3.0",
+          "Name": "markdown-it-py",
+          "Identifier": {
+            "PURL": "pkg:pypi/markdown-it-py@4.3.0",
+            "UID": "2e16d5f7d6b34fe1",
+            "BOMRef": "markdown-it-py==4.3.0"
+          },
+          "Version": "4.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "mdurl@0.1.2"
+          ]
+        },
+        {
+          "ID": "mdurl@0.1.2",
+          "Name": "mdurl",
+          "Identifier": {
+            "PURL": "pkg:pypi/mdurl@0.1.2",
+            "UID": "ba9107aef768992c",
+            "BOMRef": "mdurl==0.1.2"
+          },
+          "Version": "0.1.2",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "pip@26.3",
+          "Name": "pip",
+          "Identifier": {
+            "PURL": "pkg:pypi/pip@26.3",
+            "UID": "9dad79635bf19e2f",
+            "BOMRef": "pip==26.3"
+          },
+          "Version": "26.3",
+          "Licenses": [
+            "MIT"
+          ]
+        },
+        {
+          "ID": "python-dateutil@2.9.0.post0",
+          "Name": "python-dateutil",
+          "Identifier": {
+            "PURL": "pkg:pypi/python-dateutil@2.9.0.post0",
+            "UID": "7f31b286e96ac9d8",
+            "BOMRef": "python-dateutil==2.9.0.post0"
+          },
+          "Version": "2.9.0.post0",
+          "Licenses": [
+            "License :: OSI Approved :: Apache Software License",
+            "License :: OSI Approved :: BSD License"
+          ],
+          "DependsOn": [
+            "six@1.17.0"
+          ]
+        },
+        {
+          "ID": "rich@14.3.3",
+          "Name": "rich",
+          "Identifier": {
+            "PURL": "pkg:pypi/rich@14.3.3",
+            "UID": "a1adb57c91d40036",
+            "BOMRef": "rich==14.3.3"
+          },
+          "Version": "14.3.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "DependsOn": [
+            "Pygments@2.21.0",
+            "markdown-it-py@4.3.0"
+          ]
+        },
+        {
+          "ID": "six@1.17.0",
+          "Name": "six",
+          "Identifier": {
+            "PURL": "pkg:pypi/six@1.17.0",
+            "UID": "ebbc1667d5ade43c",
+            "BOMRef": "six==1.17.0"
+          },
+          "Version": "1.17.0",
+          "Licenses": [
+            "MIT"
+          ]
+        }
+      ]
+    }
+  ]
+}

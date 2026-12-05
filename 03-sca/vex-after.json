@@ -1,0 +1,145 @@
+﻿{
+    "components":  [
+                       {
+                           "bom-ref":  "pip==26.3",
+                           "description":  "The PyPA recommended tool for installing Python packages.",
+                           "externalReferences":  [
+                                                      {
+                                                          "comment":  "from packaging metadata Project-URL: Documentation",
+                                                          "type":  "documentation",
+                                                          "url":  "https://pip.pypa.io"
+                                                      },
+                                                      {
+                                                          "comment":  "from packaging metadata Project-URL: Source",
+                                                          "type":  "other",
+                                                          "url":  "https://github.com/pypa/pip"
+                                                      },
+                                                      {
+                                                          "comment":  "from packaging metadata Project-URL: Changelog",
+                                                          "type":  "release-notes",
+                                                          "url":  "https://pip.pypa.io/en/stable/news/"
+                                                      },
+                                                      {
+                                                          "comment":  "from packaging metadata Project-URL: Homepage",
+                                                          "type":  "website",
+                                                          "url":  "https://pip.pypa.io/"
+                                                      }
+                                                  ],
+                           "licenses":  [
+                                            {
+                                                "license":  {
+                                                                "acknowledgement":  "declared",
+                                                                "id":  "MIT"
+                                                            }
+                                            }
+                                        ],
+                           "name":  "pip",
+                           "purl":  "pkg:pypi/pip@26.3",
+                           "type":  "library",
+                           "version":  "26.3"
+                       }
+                   ],
+    "version":  1,
+    "bomFormat":  "CycloneDX",
+    "metadata":  {
+                     "timestamp":  "2026-12-05T15:41:51.2565534Z",
+                     "component":  {
+                                       "name":  "Task Manager",
+                                       "version":  "1.0",
+                                       "type":  "application"
+                                   }
+                 },
+    "vulnerabilities":  [
+                            {
+                                "analysis":  {
+                                                 "detail":  "pip updated from 24.0 to 26.3. Repeat Trivy scan detected no vulnerabilities. pip is used for dependency installation, not application runtime.",
+                                                 "response":  [
+                                                                  "update"
+                                                              ],
+                                                 "state":  "resolved"
+                                             },
+                                "id":  "CVE-2025-8869",
+                                "affects":  [
+                                                {
+                                                    "ref":  "pip==26.3"
+                                                }
+                                            ]
+                            },
+                            {
+                                "analysis":  {
+                                                 "detail":  "pip updated from 24.0 to 26.3. Repeat Trivy scan detected no vulnerabilities. pip is used for dependency installation, not application runtime.",
+                                                 "response":  [
+                                                                  "update"
+                                                              ],
+                                                 "state":  "resolved"
+                                             },
+                                "id":  "CVE-2026-13346",
+                                "affects":  [
+                                                {
+                                                    "ref":  "pip==26.3"
+                                                }
+                                            ]
+                            },
+                            {
+                                "analysis":  {
+                                                 "detail":  "pip updated from 24.0 to 26.3. Repeat Trivy scan detected no vulnerabilities. pip is used for dependency installation, not application runtime.",
+                                                 "response":  [
+                                                                  "update"
+                                                              ],
+                                                 "state":  "resolved"
+                                             },
+                                "id":  "CVE-2026-3219",
+                                "affects":  [
+                                                {
+                                                    "ref":  "pip==26.3"
+                                                }
+                                            ]
+                            },
+                            {
+                                "analysis":  {
+                                                 "detail":  "pip updated from 24.0 to 26.3. Repeat Trivy scan detected no vulnerabilities. pip is used for dependency installation, not application runtime.",
+                                                 "response":  [
+                                                                  "update"
+                                                              ],
+                                                 "state":  "resolved"
+                                             },
+                                "id":  "CVE-2026-6357",
+                                "affects":  [
+                                                {
+                                                    "ref":  "pip==26.3"
+                                                }
+                                            ]
+                            },
+                            {
+                                "analysis":  {
+                                                 "detail":  "pip updated from 24.0 to 26.3. Repeat Trivy scan detected no vulnerabilities. pip is used for dependency installation, not application runtime.",
+                                                 "response":  [
+                                                                  "update"
+                                                              ],
+                                                 "state":  "resolved"
+                                             },
+                                "id":  "CVE-2026-8643",
+                                "affects":  [
+                                                {
+                                                    "ref":  "pip==26.3"
+                                                }
+                                            ]
+                            },
+                            {
+                                "analysis":  {
+                                                 "detail":  "pip updated from 24.0 to 26.3. Repeat Trivy scan detected no vulnerabilities. pip is used for dependency installation, not application runtime.",
+                                                 "response":  [
+                                                                  "update"
+                                                              ],
+                                                 "state":  "resolved"
+                                             },
+                                "id":  "CVE-2026-1703",
+                                "affects":  [
+                                                {
+                                                    "ref":  "pip==26.3"
+                                                }
+                                            ]
+                            }
+                        ],
+    "specVersion":  "1.6"
+}
